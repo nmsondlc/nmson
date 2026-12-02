@@ -1,0 +1,10 @@
+{
+  "hoatDong": true,
+  "thongBao": "",
+  "chucNang": {
+    "kySo": true,
+    "phcn": true,
+    "checkXml": true,
+    "xepLich": true
+  }
+}
